@@ -15,7 +15,6 @@ void solve() {
     if(b<0 || a>0)
         cout<<b-a<<"\n";
     else {
-        int ans = 0;
         if(abs(b)==abs(a))
             cout<<0<<"\n";
         else {
